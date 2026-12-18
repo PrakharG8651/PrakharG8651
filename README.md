@@ -18,3 +18,21 @@ I'm currently learning about the tech world. I like to explore new languages.<br
 <img src="https://leetcode-badge-showcase.vercel.app/api?username=Prakhar_8651&animated=true&theme=nightowl" alt="LeetCode Badges" />
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+
+## About the author
+
+Hi, I'm **Prakhar Gupta**. I build and share projects here. Find me on [GitHub](https://github.com/PrakharG8651).
+
+<table>
+  <tr>
+    <td valign="middle">
+      Open-source support<br>
+      <a href="https://buymeacoffee.com/orange8651">☕ Buy Me a Coffee</a>
+    </td>
+    <td align="right" valign="middle">
+      <a href="https://buymeacoffee.com/orange8651">
+        <img src="https://raw.githubusercontent.com/amshivang/amshivang/main/qr-code.png" alt="Scan to support Prakhar on Buy Me a Coffee" width="160">
+      </a>
+    </td>
+  </tr>
+</table>
